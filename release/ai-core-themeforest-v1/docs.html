@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Documentation | AI-CORE Template</title>
+  <meta name="description" content="AI-CORE Template Documentation - Installation guide, customization options, and technical reference.">
+  
+  <!-- Preconnect para Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  
+  <!-- Importação de Fontes -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  
+  <!-- CSS Principal (MINIFIED for production) -->
+  <link rel="stylesheet" href="assets/style.min.css" />
+  <link rel="icon" type="image/png" href="assets/images/favicon-32.png">
+  
+  <style>
+    .docs { padding: 80px 0; }
+    .docs .card { margin: 16px auto; max-width: 980px; }
+    .docs h2 { margin-bottom: 10px; color: var(--color-light-text); }
+    .docs h3 { color: var(--color-light-text); }
+    .docs pre { 
+      background: var(--color-medium-dark-bg); 
+      padding: 16px; 
+      border-radius: 8px; 
+      overflow-x: auto;
+      border: 1px solid var(--color-border-dark);
+    }
+    .docs code { 
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace; 
+      color: var(--color-primary-accent);
+      font-size: 0.9rem;
+    }
+    .docs pre code {
+      color: var(--color-light-text);
+    }
+    .docs a {
+      color: var(--color-primary-accent);
+      text-decoration: none;
+      transition: color 0.3s;
+    }
+    .docs a:hover {
+      color: var(--color-cta-button-hover);
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  
+  <header class="header visible">
+    <div class="container">
+      <h1 class="logo">AI-CORE</h1>
+      
+      <!-- Mobile Menu Toggle -->
+      <button class="mobile-menu-toggle" aria-expanded="false" aria-label="Toggle navigation menu">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+
+      <nav class="nav">
+        <div class="nav-links">
+          <a href="index.html">Live Demo</a>
+          <a href="#installation">Install</a>
+          <a href="#customization">Customize</a>
+          <a href="#credits">Credits</a>
+        </div>
+        <div class="nav-actions">
+          <a href="index.html" class="btn-cta">Back to Home</a>
+          <button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark/light mode">
+            <i class="fas fa-sun"></i>
+          </button>
+          <i class="fas fa-user user-icon" aria-label="User profile"></i>
+        </div>
+      </nav>
+    </div>
+  </header>
+  
+  <main id="main-content" class="docs" style="padding-top: 120px;">
+    <section class="features-carousel" id="installation" style="padding: 40px 0;">
+      <div class="container">
+        <h3><i class="fas fa-download"></i> Installation</h3>
+        <div class="card">
+          <p>Option A: Open <code>index.html</code> directly in your browser.</p>
+          <p>Option B: Run a local server:</p>
+          <pre><code>npm install
+npm start  # http://localhost:3000</code></pre>
+        </div>
+      </div>
+    </section>
+    
+    <section class="features-carousel" id="customization" style="padding: 40px 0;">
+      <div class="container">
+        <h3><i class="fas fa-palette"></i> Customization</h3>
+        <div class="card">
+          <h2>Colors</h2>
+          <pre><code>/* assets/style.css */
+:root {
+  --color-primary-accent: #00bcd4;
+  --color-dark-bg: #11141A;
+  --color-light-text: #F4F4F9;
+}</code></pre>
+          <h2>Hero typing text</h2>
+          <pre><code>// assets/main.js
+const fullText = "Transform Data Overload into Actionable Intelligence.";</code></pre>
+          <h2>Pricing</h2>
+          <p>Edit the cards in <code>index.html</code> under the <strong>pricing</strong> section.</p>
+        </div>
+      </div>
+    </section>
+    <section class="features-carousel" id="credits" style="padding: 40px 0;">
+      <div class="container">
+        <h3><i class="fas fa-award"></i> Credits & Licenses</h3>
+        <div class="card">
+          <ul class="features-list">
+            <li>Google Fonts (Poppins, Roboto) — <a href="https://fonts.google.com/" target="_blank" rel="noopener">fonts.google.com</a></li>
+            <li>Font Awesome Free — <a href="https://fontawesome.com/" target="_blank" rel="noopener">fontawesome.com</a></li>
+          </ul>
+          <p>Replace demo images in <code>assets/images/your-image.png</code> with your own licensed images.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+  
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2025 AI-CORE. All Rights Reserved.</p>
+      <div class="footer-links">
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button class="back-to-top" aria-label="Back to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <!-- Toast Container -->
+  <div class="toast-container" role="status" aria-live="polite"></div>
+
+  <script src="assets/js/console-filter.js"></script>
+  <script src="assets/js/particles-stub.js"></script>
+  <script src="assets/main.min.js" defer></script>
+</body>
+</html>

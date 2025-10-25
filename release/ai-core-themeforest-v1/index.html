@@ -1,0 +1,1011 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Performance: preconnect to font providers -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+    <!-- SEO Meta Tags -->
+    <title>AI-CORE | Minimalist SaaS Landing Page Template</title>
+    <meta name="description" content="Professional AI-powered SaaS landing page template with glassmorphism design, modern animations, and conversion-optimized layout. Perfect for tech startups and SaaS companies.">
+    <meta name="keywords" content="saas landing page, ai template, glassmorphism, tech startup, conversion optimized, modern design">
+    <meta name="author" content="AI-CORE Template">
+    <meta name="theme-color" content="#11141A">
+    <meta name="color-scheme" content="dark light">
+    
+    <!-- Open Graph Meta Tags -->
+    <link rel="canonical" href="https://your-demo-url.example.com/">
+    <meta property="og:title" content="AI-CORE | Minimalist SaaS Landing Page Template">
+    <meta property="og:description" content="Professional AI-powered SaaS landing page template with modern design and conversion optimization.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://your-demo-url.example.com/">
+    <meta property="og:image" content="assets/images/previews/ai-core-og-1200x630.webp">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="AI-CORE SaaS template preview">
+    
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="AI-CORE | Minimalist SaaS Landing Page Template">
+    <meta name="twitter:description" content="Professional AI-powered SaaS landing page template with modern design.">
+    <meta name="twitter:image" content="assets/images/previews/ai-core-og-1200x630.webp">
+    <meta name="twitter:image:alt" content="AI-CORE SaaS template preview">
+    
+    <!-- Favicon -->
+    <!-- Preload important social/hero preview image to help LCP when used as preview -->
+    <link rel="preload" as="image" href="assets/images/previews/ai-core-og-1200x630.webp">
+
+    <link rel="icon" type="image/png" href="assets/images/favicon-32.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/images/apple-touch-icon.png">
+
+    <!-- Preload Google Fonts -->
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Roboto:wght@400;500;700&display=swap" onload="this.rel='stylesheet'">
+    <noscript>
+      <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Roboto:wght@400;500;700&display=swap">
+    </noscript>
+
+    <!-- Preload Font Awesome -->
+    <link rel="preload" as="style" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" onload="this.rel='stylesheet'">
+    <noscript>
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    </noscript>
+
+    <!-- Importação de Fontes Premium (Poppins para Títulos, Roboto para Corpo) -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <!-- Importação de Ícones (Font Awesome) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+    <!-- Link para o CSS principal (MINIFIED for production) -->
+    <link rel="stylesheet" href="assets/style.min.css">
+</head>
+<body>
+
+    <!-- Accessibility: Skip to main content -->
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <!-- No-JS fallback: ensure preloader doesn't block content -->
+    <noscript>
+        <style>
+            #preloader { display: none !important; }
+        </style>
+    </noscript>
+
+<!-- LOADING -->
+
+    <div id="preloader">
+        <div class="wrapper">
+            <div class="circle"></div>
+            <div class="circle"></div>
+            <div class="circle"></div>
+            <div class="shadow"></div>
+            <div class="shadow"></div>
+            <div class="shadow"></div>
+        </div>
+    </div>
+
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress" role="progressbar" aria-label="Page scroll progress" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100">
+        <div class="scroll-progress-bar"></div>
+    </div>
+
+    <!-- ========================================================================= -->
+    <!-- HEADER: Navbar (Usa 'hidden-element' para o Progressive Loading) -->
+    <!-- ========================================================================= -->
+    <header class="header hidden-element">
+        <div class="container">
+            <h1 class="logo">AI-CORE</h1>
+            
+            <!-- Mobile Menu Toggle -->
+            <button class="mobile-menu-toggle" aria-label="Toggle mobile menu" aria-expanded="false">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+
+            <!-- Navigation -->
+            <nav class="nav">
+                <div class="nav-links">
+                    <a href="about.html" aria-label="About Our Company">About Us</a>
+                    <a href="#features" aria-label="Our Features">Features</a>
+                    <a href="#pricing" aria-label="Our Pricing Plans">Pricing</a>
+                    <a href="#faq" aria-label="Frequently Asked Questions">FAQ</a>
+                    <a href="contact.html" aria-label="Contact Us">Contact Us</a>
+                </div>
+                <div class="nav-actions">
+                    <a href="#" class="btn-cta">Start Free Trial</a>
+                    <button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark/light mode">
+                        <i class="fas fa-sun"></i>
+                    </button>
+                    <i class="fas fa-user user-icon" aria-label="User profile"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <!-- ========================================================================= -->
+        <!-- HERO SECTION: O bloco central de "Vidro Fosco" - Alta Conversão -->
+        <!-- O efeito de Glass Card é definido no CSS: .hero .container -->
+        <!-- ========================================================================= -->
+        <section id="hero" class="hero hero-v1" data-variant="v1">
+            <!-- Particles.js Background Container -->
+            <div id="particles-js" class="particles-container"></div>
+            
+            <div class="container">
+                <!-- CRÍTICO: O elemento que contém o LED Rotacional (para a animação CSS) -->
+                <div class="rotating-border-pole"></div> 
+
+                <div class="hero-content">
+                    <!-- H2: Target do JavaScript para o efeito Typing Effect (Máquina de Escrever) -->
+                    <h2><span id="typing-text" class="typing-effect typing-target"></span></h2>
+
+                    <!-- Subtítulo: Fica estático para dar contexto imediato -->
+                    <p>Dive into the art assets, where innovative blockchain technology meets financial expertise.</p>
+
+                    <!-- Formulário de Conversão (Call-to-Action Principal) -->
+                    <form class="subscribe-form" id="hero-form" action="#" method="POST" novalidate>
+                        <div class="form-group">
+                            <input 
+                                type="email" 
+                                id="hero-email" 
+                                name="email" 
+                                placeholder="Enter your corporate email" 
+                                aria-label="Corporate Email Input" 
+                                aria-describedby="email-error"
+                                required
+                                autocomplete="email"
+                            >
+                            <div id="email-error" class="error-message" role="alert" aria-live="polite"></div>
+                        </div>
+                        <button type="submit" class="btn-primary" aria-describedby="submit-description">
+                            Get Instant Access
+                        </button>
+                        <div id="submit-description" class="sr-only">Submit your email to get instant access to AI-CORE platform</div>
+                    </form>
+                </div>
+            </div>
+        </section>
+        <!-- ========================================================================= -->
+        <!-- INTEGRATIONS SECTION: Logos animados, microinterações, tooltips -->
+        <!-- ========================================================================= -->
+        <section id="integrations" class="integrations-section hidden-element">
+            <div class="container">
+                <h3>Seamless Integrations</h3>
+                <p class="integrations-subtitle">Connect AI-CORE with your favorite tools</p>
+                <div class="integrations-logos">
+                    <div class="integration-logo" tabindex="0" title="Zapier">
+                        <img src="assets/images/zapier-logo.svg" alt="Zapier logo" width="48" height="48" loading="lazy" decoding="async">
+                    </div>
+                    <div class="integration-logo" tabindex="0" title="Slack">
+                        <img src="assets/images/slack-logo.svg" alt="Slack logo" width="48" height="48" loading="lazy" decoding="async">
+                    </div>
+                    <div class="integration-logo" tabindex="0" title="Google Sheets">
+                        <img src="assets/images/google-sheets-logo.svg" alt="Google Sheets logo" width="48" height="48" loading="lazy" decoding="async">
+                    </div>
+                    <div class="integration-logo" tabindex="0" title="Salesforce">
+                        <img src="assets/images/salesforce-logo.svg" alt="Salesforce logo" width="48" height="48" loading="lazy" decoding="async">
+                    </div>
+                    <div class="integration-logo" tabindex="0" title="HubSpot">
+                        <img src="assets/images/hubspot-logo.svg" alt="HubSpot logo" width="48" height="48" loading="lazy" decoding="async">
+                    </div>
+                    <div class="integration-logo" tabindex="0" title="Microsoft Teams">
+                        <img src="assets/images/teams-logo.svg" alt="Microsoft Teams logo" width="48" height="48" loading="lazy" decoding="async">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================================================= -->
+
+        <!-- ========================================================================= -->
+        <!-- HERO VARIANT v2: Split Layout (Texto + Mockup) -->
+        <!-- ========================================================================= -->
+        <section class="hero hero-v2" data-variant="v2" hidden>
+            <div class="container">
+                <div class="hero-split">
+                    <div class="hero-left">
+                        <h2>
+                            <span class="typing-target">Scale AI Insights Across Your Business</span>
+                        </h2>
+                        <p>Plug-and-play analytics with enterprise-grade security and blazing-fast performance.</p>
+                        <div class="cta-buttons">
+                            <a href="#pricing" class="btn-cta">View Pricing</a>
+                            <a href="docs.html" class="btn-primary" style="margin-left: 12px;">Read Docs</a>
+                        </div>
+                    </div>
+                    <div class="hero-right">
+                        <div class="mockup-box" aria-hidden="true">
+                            <div class="mockup-header"></div>
+                            <div class="mockup-content"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================================================= -->
+        <!-- HERO VARIANT v3: Minimalist Centered (Motion Gradient) -->
+        <!-- ========================================================================= -->
+        <section class="hero hero-v3" data-variant="v3" hidden>
+            <div class="container">
+                <div class="hero-content">
+                    <h2>
+                        <span class="typing-target">From Data Noise to Clear Decisions</span>
+                    </h2>
+                    <p>Clean, focused, and optimized for conversions — built with accessibility and performance in mind.</p>
+                    <div class="cta-buttons">
+                        <a href="#features" class="btn-cta">Explore Features</a>
+                        <a href="contact.html" class="btn-primary" style="margin-left: 12px;">Talk to Sales</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================================================= -->
+        <!-- STATS SECTION: Animated Counter Statistics -->
+        <!-- ========================================================================= -->
+        <section class="stats-section">
+            <div class="container">
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <i class="fas fa-users stat-icon"></i>
+                        <div class="stat-number" data-target="50000" data-format="kplus">0</div>
+                        <div class="stat-label">Active Users</div>
+                    </div>
+                    <div class="stat-card">
+                        <i class="fas fa-globe stat-icon"></i>
+                        <div class="stat-number" data-target="120" data-format="plus">0</div>
+                        <div class="stat-label">Countries Served</div>
+                    </div>
+                    <div class="stat-card">
+                        <i class="fas fa-shield-alt stat-icon"></i>
+                        <div class="stat-number" data-target="99.9" data-format="percent">0</div>
+                        <div class="stat-label">Uptime %</div>
+                    </div>
+                    <div class="stat-card">
+                        <i class="fas fa-award stat-icon"></i>
+                        <div class="stat-number" data-target="15" data-format="plus">0</div>
+                        <div class="stat-label">Years Experience</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        
+
+        <!-- ========================================================================= -->
+        <!-- FEATURES: Carrossel Automático de Recursos (Futurista e Profissional) -->
+        <!-- Carrossel que pausa no hover, mantendo a estética azul futurista -->
+        <!-- ========================================================================= -->
+    <section id="features" class="features-carousel hidden-element" role="region" aria-labelledby="features-heading">
+            <div class="container">
+        <h3 id="features-heading">Why Our AI Outperforms the Competition</h3>
+                <p class="features-subtitle">Discover the cutting-edge features that set us apart</p>
+                
+                <div class="carousel-container">
+                    <div class="carousel-track" id="carousel-track">
+                        <!-- Primeira sequência de features -->
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <i class="fas fa-bolt"></i>
+                            </div>
+                            <h4>Real-Time Analysis</h4>
+                            <p>Process billions of data points per second with zero latency and instant insights.</p>
+                            <div class="feature-glow"></div>
+                        </div>
+                        
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <i class="fas fa-shield-alt"></i>
+                            </div>
+                            <h4>Military-Grade Security</h4>
+                            <p>Your data is protected by end-to-end encryption and blockchain technology.</p>
+                            <div class="feature-glow"></div>
+                        </div>
+                        
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <i class="fas fa-plug"></i>
+                            </div>
+                            <h4>Seamless Integration</h4>
+                            <p>Connect to any existing CRM or data warehouse in under 5 minutes.</p>
+                            <div class="feature-glow"></div>
+                        </div>
+                        
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <i class="fas fa-brain"></i>
+                            </div>
+                            <h4>Predictive Modeling</h4>
+                            <p>Access future market trends with over 99% accuracy through deep learning.</p>
+                            <div class="feature-glow"></div>
+                        </div>
+                        
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <i class="fas fa-chart-line"></i>
+                            </div>
+                            <h4>Advanced Analytics</h4>
+                            <p>Comprehensive reporting and visualization tools for data-driven decisions.</p>
+                            <div class="feature-glow"></div>
+                        </div>
+                        
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <i class="fas fa-robot"></i>
+                            </div>
+                            <h4>AI Automation</h4>
+                            <p>Intelligent workflow automation that adapts to your business processes.</p>
+                            <div class="feature-glow"></div>
+                        </div>
+                        
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <i class="fas fa-cloud"></i>
+                            </div>
+                            <h4>Cloud Infrastructure</h4>
+                            <p>Scalable cloud solutions with 99.9% uptime and global accessibility.</p>
+                            <div class="feature-glow"></div>
+                        </div>
+                        
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <i class="fas fa-users"></i>
+                            </div>
+                            <h4>Team Collaboration</h4>
+                            <p>Real-time collaboration tools for seamless team coordination and sharing.</p>
+                            <div class="feature-glow"></div>
+                        </div>
+                        
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <i class="fas fa-database"></i>
+                            </div>
+                            <h4>Data Management</h4>
+                            <p>Advanced data storage, processing, and management with enterprise-grade reliability.</p>
+                            <div class="feature-glow"></div>
+                        </div>
+                        
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <i class="fas fa-mobile-alt"></i>
+                            </div>
+                            <h4>Mobile Access</h4>
+                            <p>Full platform access on any device with responsive design and native apps.</p>
+                            <div class="feature-glow"></div>
+                        </div>
+                        
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <i class="fas fa-cogs"></i>
+                            </div>
+                            <h4>Custom Workflows</h4>
+                            <p>Build and customize workflows that perfectly match your business requirements.</p>
+                            <div class="feature-glow"></div>
+                        </div>
+                        
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <i class="fas fa-headset"></i>
+                            </div>
+                            <h4>24/7 Support</h4>
+                            <p>Round-the-clock expert support with dedicated account managers and priority assistance.</p>
+                            <div class="feature-glow"></div>
+                        </div>
+                        
+                        <!-- Segunda sequência (duplicação para infinito) -->
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <i class="fas fa-bolt"></i>
+                            </div>
+                            <h4>Real-Time Analysis</h4>
+                            <p>Process billions of data points per second with zero latency and instant insights.</p>
+                            <div class="feature-glow"></div>
+                        </div>
+                        
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <i class="fas fa-shield-alt"></i>
+                            </div>
+                            <h4>Military-Grade Security</h4>
+                            <p>Your data is protected by end-to-end encryption and blockchain technology.</p>
+                            <div class="feature-glow"></div>
+                        </div>
+                        
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <i class="fas fa-plug"></i>
+                            </div>
+                            <h4>Seamless Integration</h4>
+                            <p>Connect to any existing CRM or data warehouse in under 5 minutes.</p>
+                            <div class="feature-glow"></div>
+                        </div>
+                        
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <i class="fas fa-brain"></i>
+                            </div>
+                            <h4>Predictive Modeling</h4>
+                            <p>Access future market trends with over 99% accuracy through deep learning.</p>
+                            <div class="feature-glow"></div>
+                        </div>
+                        
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <i class="fas fa-chart-line"></i>
+                            </div>
+                            <h4>Advanced Analytics</h4>
+                            <p>Comprehensive reporting and visualization tools for data-driven decisions.</p>
+                            <div class="feature-glow"></div>
+                        </div>
+                        
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <i class="fas fa-robot"></i>
+                            </div>
+                            <h4>AI Automation</h4>
+                            <p>Intelligent workflow automation that adapts to your business processes.</p>
+                            <div class="feature-glow"></div>
+                        </div>
+                        
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <i class="fas fa-cloud"></i>
+                            </div>
+                            <h4>Cloud Infrastructure</h4>
+                            <p>Scalable cloud solutions with 99.9% uptime and global accessibility.</p>
+                            <div class="feature-glow"></div>
+                        </div>
+                        
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <i class="fas fa-users"></i>
+                            </div>
+                            <h4>Team Collaboration</h4>
+                            <p>Real-time collaboration tools for seamless team coordination and sharing.</p>
+                            <div class="feature-glow"></div>
+                        </div>
+                        
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <i class="fas fa-database"></i>
+                            </div>
+                            <h4>Data Management</h4>
+                            <p>Advanced data storage, processing, and management with enterprise-grade reliability.</p>
+                            <div class="feature-glow"></div>
+                        </div>
+                        
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <i class="fas fa-mobile-alt"></i>
+                            </div>
+                            <h4>Mobile Access</h4>
+                            <p>Full platform access on any device with responsive design and native apps.</p>
+                            <div class="feature-glow"></div>
+                        </div>
+                        
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <i class="fas fa-cogs"></i>
+                            </div>
+                            <h4>Custom Workflows</h4>
+                            <p>Build and customize workflows that perfectly match your business requirements.</p>
+                            <div class="feature-glow"></div>
+                        </div>
+                        
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <i class="fas fa-headset"></i>
+                            </div>
+                            <h4>24/7 Support</h4>
+                            <p>Round-the-clock expert support with dedicated account managers and priority assistance.</p>
+                            <div class="feature-glow"></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Indicadores + Controles (Prev/Next) -->
+                <div class="carousel-controls" aria-label="Carousel controls">
+                    <button class="control-btn prev" aria-label="Previous slide">
+                        <i class="fas fa-chevron-left" aria-hidden="true"></i>
+                        <span class="sr-only">Previous</span>
+                    </button>
+                    <div class="carousel-indicators" aria-label="Carousel slide indicators">
+                        <div class="indicator active" data-slide="0" role="button" tabindex="0" aria-label="Go to slide 1" aria-current="true"></div>
+                        <div class="indicator" data-slide="1" role="button" tabindex="0" aria-label="Go to slide 2"></div>
+                        <div class="indicator" data-slide="2" role="button" tabindex="0" aria-label="Go to slide 3"></div>
+                        <div class="indicator" data-slide="3" role="button" tabindex="0" aria-label="Go to slide 4"></div>
+                        <div class="indicator" data-slide="4" role="button" tabindex="0" aria-label="Go to slide 5"></div>
+                        <div class="indicator" data-slide="5" role="button" tabindex="0" aria-label="Go to slide 6"></div>
+                        <div class="indicator" data-slide="6" role="button" tabindex="0" aria-label="Go to slide 7"></div>
+                        <div class="indicator" data-slide="7" role="button" tabindex="0" aria-label="Go to slide 8"></div>
+                        <div class="indicator" data-slide="8" role="button" tabindex="0" aria-label="Go to slide 9"></div>
+                        <div class="indicator" data-slide="9" role="button" tabindex="0" aria-label="Go to slide 10"></div>
+                        <div class="indicator" data-slide="10" role="button" tabindex="0" aria-label="Go to slide 11"></div>
+                        <div class="indicator" data-slide="11" role="button" tabindex="0" aria-label="Go to slide 12"></div>
+                    </div>
+                    <button class="control-btn next" aria-label="Next slide">
+                        <i class="fas fa-chevron-right" aria-hidden="true"></i>
+                        <span class="sr-only">Next</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+       
+        <!-- ========================================================================= -->
+        <!-- TESTIMONIALS. -->
+        <!-- ========================================================================= -->
+
+        <section id="testimonials" class="testimonials hidden-element">
+            <div class="container">
+                <div class="section-header">
+                    <h3>Trusted by AI Leaders Worldwide</h3>
+                    <p class="features-subtitle">Hear what founders and developers are saying about the AI-CORE platform.</p>
+                </div>
+
+                <div class="testimonials-grid">
+
+                    <div class="testimonial-card hidden-element">
+                        <div class="card-glow"></div>
+                        <i class="fas fa-quote-right quote-icon"></i>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimony-text">"The speed of development with AI-CORE's integration tools is unmatched. Our team went from concept to MVP in days, not weeks. A true 10x multiplier."</p>
+                        <div class="client-info">
+                            <div class="client-avatar"></div>
+                            <div>
+                                <h5 class="client-name">Alex Rivas</h5>
+                                <p class="client-title">CTO, DataFusion Labs</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card hidden-element">
+                        <div class="card-glow"></div>
+                        <i class="fas fa-quote-right quote-icon"></i>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimony-text">"Finally, a template that respects performance and design equally. The glassmorphism look is stunning and the clean code made customization a breeze. Worth every penny!"</p>
+                        <div class="client-info">
+                            <div class="client-avatar"></div>
+                            <div>
+                                <h5 class="client-name">Sara Chen</h5>
+                                <p class="client-title">Lead Frontend Dev, HyperFlow</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card hidden-element">
+                        <div class="card-glow"></div>
+                        <i class="fas fa-quote-right quote-icon"></i>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimony-text">"Security and compliance were our top concerns. AI-CORE's architecture gave us confidence to deploy our financial AI models quickly and safely."</p>
+                        <div class="client-info">
+                            <div class="client-avatar"></div>
+                            <div>
+                                <h5 class="client-name">Mark S.</h5>
+                                <p class="client-title">Head of FinTech Security</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial-card hidden-element">
+                        <div class="card-glow"></div>
+                        <i class="fas fa-quote-right quote-icon"></i>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimony-text">"The predictive accuracy of the AI model powered by this platform dramatically increased our Q3 profits. An indispensable tool for serious data scientists."</p>
+                        <div class="client-info">
+                            <div class="client-avatar"></div>
+                            <div>
+                                <h5 class="client-name">Jessica Lane</h5>
+                                <p class="client-title">Data Scientist, Nebula Corp</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card hidden-element">
+                        <div class="card-glow"></div>
+                        <i class="fas fa-quote-right quote-icon"></i>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimony-text">"Impressed by the thought process behind the UI. It's intuitive, modern, and perfectly suited for B2B SaaS conversion."</p>
+                        <div class="client-info">
+                            <div class="client-avatar"></div>
+                            <div>
+                                <h5 class="client-name">Ben J.</h5>
+                                <p class="client-title">UI/UX Consultant</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card hidden-element">
+                        <div class="card-glow"></div>
+                        <i class="fas fa-quote-right quote-icon"></i>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimony-text">"The integrated analytics tools reduced our client churn by 40% in the first month. A massive ROI."</p>
+                        <div class="client-info">
+                            <div class="client-avatar"></div>
+                            <div>
+                                <h5 class="client-name">Oliver Lee</h5>
+                                <p class="client-title">Founder, MetaCode</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+                
+                <!-- Testimonial Navigation -->
+                <div class="testimonial-nav">
+                    <button class="testimonial-btn prev" aria-label="Previous testimonial">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    <div class="testimonial-indicators" role="tablist" aria-label="Testimonial navigation">
+                        <button class="indicator" role="tab" aria-selected="true" aria-label="Testimonial 1"></button>
+                        <button class="indicator" role="tab" aria-selected="false" aria-label="Testimonial 2"></button>
+                        <button class="indicator" role="tab" aria-selected="false" aria-label="Testimonial 3"></button>
+                        <button class="indicator" role="tab" aria-selected="false" aria-label="Testimonial 4"></button>
+                        <button class="indicator" role="tab" aria-selected="false" aria-label="Testimonial 5"></button>
+                        <button class="indicator" role="tab" aria-selected="false" aria-label="Testimonial 6"></button>
+                    </div>
+                    <button class="testimonial-btn next" aria-label="Next testimonial">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                </div>
+            </div>
+        </section>
+        <!-- ========================================================================= -->
+        <!-- PRICING: Seção de Preços. Requer JS para alternância Mensal/Anual. -->
+        <!-- ========================================================================= -->
+        <section id="pricing" class="pricing hidden-element">
+            <div class="container">
+                <h3>Simple, Transparent Pricing</h3>
+
+                <div class="pricing-toggle" role="group" aria-label="Billing period">
+                    <span class="toggle-label monthly active" id="label-monthly">Monthly</span>
+                    <label class="switch" aria-labelledby="label-monthly label-annually">
+                        <input type="checkbox" id="pricing-switch" aria-label="Toggle billing period">
+                        <span class="slider" aria-hidden="true"></span>
+                    </label>
+                    <span class="toggle-label annually" id="label-annually">
+                        Annually
+                        <span class="save-badge" aria-label="Save 20 percent">Save 20%</span>
+                    </span>
+                </div>
+
+                <!-- Container para o switch de preços Mensal/Anual (Botões) -->
+                <div class="pricing-cards">
+
+    <div class="card">
+        <h4>Basic Plan</h4>
+    <p class="price" data-monthly="$49" data-annually="$39" aria-live="polite">$49/mo</p>
+        <ul class="features-list">
+            <li>5,000 Data Queries</li>
+            <li>Standard Reporting</li>
+            <li>Email Support</li>
+            <li class="disabled">Priority Support</li>
+            <li class="disabled">Dedicated AI Model</li>
+        </ul>
+        <a href="#" class="btn-secondary">Choose Basic</a>
+    </div>
+
+                <div class="card most-popular">
+                    <span class="badge">Most Popular</span>
+                    <h4>Pro Plan</h4>
+                    <p class="price" data-monthly="$99" data-annually="$79" aria-live="polite">$99/mo</p>
+                    <ul class="features-list">
+                        <li>Unlimited Data Queries</li>
+                        <li>Advanced Predictive Reports</li>
+                        <li>Priority Support</li>
+                        <li>Multi-User Access</li>
+                        <li class="disabled">Dedicated AI Model</li>
+                    </ul>
+                    <a href="#" class="btn-primary">Choose Pro</a>
+                </div>
+
+                <div class="card">
+                    <h4>Enterprise</h4>
+                    <p class="price" data-monthly="$249" data-annually="$199" aria-live="polite">$249/mo</p>
+                    <ul class="features-list">
+                        <li>Unlimited Data Queries</li>
+                        <li>Advanced Predictive Reports</li>
+                        <li>Priority Support</li>
+                        <li>Multi-User Access</li>
+                        <li>Dedicated AI Model</li>
+                    </ul>
+                    <a href="#" class="btn-secondary">Contact Sales</a>
+                </div>
+            </div>
+                    <!-- DUPLIQUE AQUI PARA MAIS PLANOS (PRO, ENTERPRISE) -->
+                </div>
+            </div>
+        </section>
+        <!-- ========================================================================= -->
+        <!-- PLAN COMPARISON TABLE: Interativa, responsiva, glassmorphism, ticks animados -->
+        <!-- ========================================================================= -->
+        <section id="plan-comparison" class="plan-comparison-section hidden-element">
+            <div class="container">
+                <h3>Compare All Plans</h3>
+                <div class="plan-comparison-table-wrapper">
+                    <table class="plan-comparison-table" role="table" aria-label="Plan Feature Comparison">
+                        <thead>
+                            <tr>
+                                <th scope="col">Features</th>
+                                <th scope="col">Basic</th>
+                                <th scope="col">Pro</th>
+                                <th scope="col">Enterprise</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <th scope="row">Data Queries</th>
+                                <td>5,000</td>
+                                <td>Unlimited</td>
+                                <td>Unlimited</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Predictive Reports</th>
+                                <td><span class="tick disabled" title="Not included"><i class="fas fa-times"></i></span></td>
+                                <td><span class="tick"><i class="fas fa-check"></i></span></td>
+                                <td><span class="tick"><i class="fas fa-check"></i></span></td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Priority Support</th>
+                                <td><span class="tick disabled" title="Not included"><i class="fas fa-times"></i></span></td>
+                                <td><span class="tick"><i class="fas fa-check"></i></span></td>
+                                <td><span class="tick"><i class="fas fa-check"></i></span></td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Multi-User Access</th>
+                                <td><span class="tick disabled" title="Not included"><i class="fas fa-times"></i></span></td>
+                                <td><span class="tick"><i class="fas fa-check"></i></span></td>
+                                <td><span class="tick"><i class="fas fa-check"></i></span></td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Dedicated AI Model</th>
+                                <td><span class="tick disabled" title="Not included"><i class="fas fa-times"></i></span></td>
+                                <td><span class="tick disabled" title="Not included"><i class="fas fa-times"></i></span></td>
+                                <td><span class="tick"><i class="fas fa-check"></i></span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+        <!-- ========================================================================= -->
+        <!-- FAQ: Frequently Asked Questions (Accordion Style) -->
+        <!-- ========================================================================= -->
+        <section id="faq" class="faq hidden-element">
+            <div class="container">
+                <div class="section-header">
+                    <h3>Frequently Asked Questions</h3>
+                    <p class="section-subtitle">Everything you need to know about AI-CORE</p>
+                </div>
+
+                <div class="faq-container">
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false" aria-controls="faq-answer-1">
+                            <span class="question-text">How do I get started?</span>
+                            <span class="faq-icon" aria-hidden="true">
+                                <i class="fas fa-plus"></i>
+                            </span>
+                        </button>
+                        <div class="faq-answer" id="faq-answer-1" role="region" aria-labelledby="faq-question-1">
+                            <div class="answer-content">
+                                <p>Getting started is easy! Just sign up for the plan that fits your needs, and you'll get instant access to our dashboard. Our onboarding wizard will guide you through the initial setup, and our 24/7 support team is always available to help.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false" aria-controls="faq-answer-2">
+                            <span class="question-text">What is included in the free trial?</span>
+                            <span class="faq-icon" aria-hidden="true">
+                                <i class="fas fa-plus"></i>
+                            </span>
+                        </button>
+                        <div class="faq-answer" id="faq-answer-2" role="region">
+                            <div class="answer-content">
+                                <p>The free trial includes full access to all Pro Plan features for 14 days. You can explore unlimited data queries, advanced reporting, priority support, and multi-user access. No credit card required to start your trial.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false" aria-controls="faq-answer-3">
+                            <span class="question-text">How do I cancel my subscription?</span>
+                            <span class="faq-icon" aria-hidden="true">
+                                <i class="fas fa-plus"></i>
+                            </span>
+                        </button>
+                        <div class="faq-answer" id="faq-answer-3" role="region">
+                            <div class="answer-content">
+                                <p>You can cancel your subscription anytime from your account settings. Simply go to Billing > Manage Subscription > Cancel. Your access will continue until the end of your current billing period, and you won't be charged again.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false" aria-controls="faq-answer-4">
+                            <span class="question-text">Do I need technical knowledge to use AI-CORE?</span>
+                            <span class="faq-icon" aria-hidden="true">
+                                <i class="fas fa-plus"></i>
+                            </span>
+                        </button>
+                        <div class="faq-answer" id="faq-answer-4" role="region">
+                            <div class="answer-content">
+                                <p>Not at all! AI-CORE is designed with an intuitive interface that anyone can use. However, we also provide advanced features and APIs for developers and data scientists who want deeper customization and integration.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false" aria-controls="faq-answer-5">
+                            <span class="question-text">How do I transfer my membership to a different account?</span>
+                            <span class="faq-icon" aria-hidden="true">
+                                <i class="fas fa-plus"></i>
+                            </span>
+                        </button>
+                        <div class="faq-answer" id="faq-answer-5" role="region">
+                            <div class="answer-content">
+                                <p>To transfer your membership, please contact our support team at <a href="mailto:support@example.com">support@example.com</a> with both account details. Our team will securely process the transfer within 24 hours while maintaining all your data and settings.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false" aria-controls="faq-answer-6">
+                            <span class="question-text">What is the refund policy?</span>
+                            <span class="faq-icon" aria-hidden="true">
+                                <i class="fas fa-plus"></i>
+                            </span>
+                        </button>
+                        <div class="faq-answer" id="faq-answer-6" role="region">
+                            <div class="answer-content">
+                                <p>We offer a 30-day money-back guarantee for all new subscriptions. If you're not satisfied with AI-CORE for any reason, contact our support team within 30 days of your purchase for a full refund, no questions asked.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- FAQ Item Especial - Still have questions? -->
+                    <div class="faq-item faq-item-cta">
+                        <div class="faq-question-cta">
+                            <span class="question-text">Still have questions?</span>
+                            <a href="contact.html" class="btn-primary btn-faq-cta">Contact Us</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================================================= -->
+        <!-- NEWSLETTER SECTION: Functional Newsletter Subscription -->
+        <!-- ========================================================================= -->
+        <section class="newsletter-section hidden-element improved-newsletter-section">
+            <div class="container">
+                <div class="newsletter-content">
+                    <div class="newsletter-text">
+                        <h3>Stay Ahead of the AI Curve</h3>
+                        <p>Get weekly insights, product updates, and exclusive tips delivered to your inbox.</p>
+                    </div>
+                    <form class="newsletter-form" id="newsletter-form" novalidate>
+                        <div class="form-group-inline">
+                            <input 
+                                type="email" 
+                                id="newsletter-email" 
+                                name="email" 
+                                placeholder="Enter your email" 
+                                aria-label="Newsletter Email" 
+                                required
+                                autocomplete="email"
+                            >
+                            <button type="submit" class="btn-newsletter" aria-label="Subscribe to newsletter">
+                                <span class="btn-text">Subscribe</span>
+                                <span class="btn-loader" style="display: none;">
+                                    <i class="fas fa-spinner fa-spin"></i>
+                                </span>
+                            </button>
+                        </div>
+                        <div class="newsletter-error" role="alert" aria-live="polite"></div>
+                        <p class="newsletter-privacy">We respect your privacy. Unsubscribe anytime.</p>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ========================================================================= -->
+    <!-- FOOTER: Rodapé (Usa 'hidden-element' para Progressive Loading) -->
+    <!-- ========================================================================= -->
+    <footer class="footer hidden-element">
+        <div class="container">
+            <p>&copy; 2025 AI-CORE. All Rights Reserved.</p>
+            <div class="footer-links">
+                <a href="privacy.html">Privacy Policy</a>
+                <a href="terms.html">Terms of Service</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" class="back-to-top" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Toast Notification Container -->
+    <div id="toast-container" class="toast-container" role="status" aria-live="polite" aria-atomic="true"></div>
+
+    <!-- Cookie Consent Banner -->
+    <div id="cookie-consent" class="cookie-consent" role="dialog" aria-labelledby="cookie-title" aria-describedby="cookie-description">
+        <div class="cookie-content">
+            <div class="cookie-icon">
+                <i class="fas fa-cookie-bite"></i>
+            </div>
+            <div class="cookie-text">
+                <h3 id="cookie-title">We Value Your Privacy</h3>
+                <p id="cookie-description">
+                    We use cookies to enhance your browsing experience, analyze site traffic, and personalize content. 
+                    By clicking "Accept All", you consent to our use of cookies. 
+                    <a href="privacy.html" class="cookie-link">Learn more</a>
+                </p>
+            </div>
+            <div class="cookie-actions">
+                <button id="cookie-accept-all" class="btn-cookie accept-all">
+                    <i class="fas fa-check"></i> Accept All
+                </button>
+                <button id="cookie-accept-essential" class="btn-cookie essential">
+                    Essential Only
+                </button>
+                <button id="cookie-settings" class="btn-cookie settings" aria-label="Cookie settings">
+                    <i class="fas fa-cog"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Particles.js Library (CDN) -->
+    <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js" defer></script>
+    
+    <!-- Script Principal - Contém Progressive Loading, Typing Effect e Pricing Switch (MINIFIED for production) -->
+    <script src="assets/js/console-filter.js" defer></script>
+    <script src="assets/js/particles-stub.js" defer></script>
+    <script src="assets/main.min.js" defer></script>
+</body>

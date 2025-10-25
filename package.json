@@ -28,9 +28,9 @@
     "url": "https://github.com/yourusername/ai-core-landing-page/issues"
   },
   "homepage": "https://yourusername.github.io/ai-core-landing-page",
-  "dependencies": {},
   "devDependencies": {
-    "http-server": "^14.1.1"
+    "http-server": "^14.1.1",
+    "playwright": "^1.56.1"
   },
   "browserslist": [
     "> 1%",
