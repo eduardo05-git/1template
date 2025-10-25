@@ -1,0 +1,160 @@
+[
+  {
+    "page": "index.html",
+    "url": "http://localhost:8000/index.html",
+    "viewport": "desktop",
+    "interactions": [
+      "theme-toggle toggled twice",
+      "submitted #hero-form",
+      "submitted #newsletter-form"
+    ],
+    "errors": [],
+    "screenshot": "assets/images/previews/qa-desktop-index.png"
+  },
+  {
+    "page": "about.html",
+    "url": "http://localhost:8000/about.html",
+    "viewport": "desktop",
+    "interactions": [
+      "theme-toggle toggled twice"
+    ],
+    "errors": [],
+    "screenshot": "assets/images/previews/qa-desktop-about.png"
+  },
+  {
+    "page": "contact.html",
+    "url": "http://localhost:8000/contact.html",
+    "viewport": "desktop",
+    "interactions": [
+      "theme-toggle toggled twice",
+      "submitted #contact-form"
+    ],
+    "errors": [],
+    "screenshot": "assets/images/previews/qa-desktop-contact.png"
+  },
+  {
+    "page": "privacy.html",
+    "url": "http://localhost:8000/privacy.html",
+    "viewport": "desktop",
+    "interactions": [
+      "theme-toggle toggled twice"
+    ],
+    "errors": [],
+    "screenshot": "assets/images/previews/qa-desktop-privacy.png"
+  },
+  {
+    "page": "terms.html",
+    "url": "http://localhost:8000/terms.html",
+    "viewport": "desktop",
+    "interactions": [
+      "theme-toggle toggled twice"
+    ],
+    "errors": [],
+    "screenshot": "assets/images/previews/qa-desktop-terms.png"
+  },
+  {
+    "page": "docs.html",
+    "url": "http://localhost:8000/docs.html",
+    "viewport": "desktop",
+    "interactions": [
+      "theme-toggle toggled twice"
+    ],
+    "errors": [],
+    "screenshot": "assets/images/previews/qa-desktop-docs.png"
+  },
+  {
+    "page": "404.html",
+    "url": "http://localhost:8000/404.html",
+    "viewport": "desktop",
+    "interactions": [
+      "theme-toggle toggled twice"
+    ],
+    "errors": [],
+    "screenshot": "assets/images/previews/qa-desktop-404.png"
+  },
+  {
+    "page": "index.html",
+    "url": "http://localhost:8000/index.html",
+    "viewport": "mobile",
+    "interactions": [
+      "theme-toggle skipped (hidden)",
+      "mobile menu opened and nav link clicked"
+    ],
+    "errors": [],
+    "screenshot": "assets/images/previews/qa-mobile-index.png"
+  },
+  {
+    "page": "about.html",
+    "url": "http://localhost:8000/about.html",
+    "viewport": "mobile",
+    "interactions": [
+      "theme-toggle skipped (hidden)",
+      "mobile menu opened and nav link clicked",
+      "submitted #hero-form",
+      "submitted #newsletter-form"
+    ],
+    "errors": [],
+    "screenshot": "assets/images/previews/qa-mobile-about.png"
+  },
+  {
+    "page": "contact.html",
+    "url": "http://localhost:8000/contact.html",
+    "viewport": "mobile",
+    "interactions": [
+      "theme-toggle skipped (hidden)",
+      "mobile menu opened and nav link clicked",
+      "submitted #hero-form",
+      "submitted #newsletter-form"
+    ],
+    "errors": [],
+    "screenshot": "assets/images/previews/qa-mobile-contact.png"
+  },
+  {
+    "page": "privacy.html",
+    "url": "http://localhost:8000/privacy.html",
+    "viewport": "mobile",
+    "interactions": [
+      "theme-toggle skipped (hidden)",
+      "mobile menu opened and nav link clicked"
+    ],
+    "errors": [],
+    "screenshot": "assets/images/previews/qa-mobile-privacy.png"
+  },
+  {
+    "page": "terms.html",
+    "url": "http://localhost:8000/terms.html",
+    "viewport": "mobile",
+    "interactions": [
+      "theme-toggle skipped (hidden)",
+      "mobile menu opened and nav link clicked"
+    ],
+    "errors": [],
+    "screenshot": "assets/images/previews/qa-mobile-terms.png"
+  },
+  {
+    "page": "docs.html",
+    "url": "http://localhost:8000/docs.html",
+    "viewport": "mobile",
+    "interactions": [
+      "theme-toggle skipped (hidden)",
+      "mobile menu opened and nav link clicked",
+      "submitted #hero-form",
+      "submitted #newsletter-form"
+    ],
+    "errors": [],
+    "screenshot": "assets/images/previews/qa-mobile-docs.png"
+  },
+  {
+    "page": "404.html",
+    "url": "http://localhost:8000/404.html",
+    "viewport": "mobile",
+    "interactions": [
+      "theme-toggle skipped (hidden)",
+      "mobile menu opened and nav link clicked",
+      "submitted #hero-form",
+      "submitted #newsletter-form"
+    ],
+    "errors": [],
+    "screenshot": "assets/images/previews/qa-mobile-404.png"
+  }
+]

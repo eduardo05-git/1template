@@ -22,7 +22,7 @@
     <meta property="og:description" content="Professional AI-powered SaaS landing page template with modern design and conversion optimization.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://your-demo-url.example.com/">
-    <meta property="og:image" content="assets/images/previews/ai-core-og-1200x630.png">
+    <meta property="og:image" content="assets/images/previews/ai-core-og-1200x630.webp">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="AI-CORE SaaS template preview">
@@ -31,11 +31,14 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="AI-CORE | Minimalist SaaS Landing Page Template">
     <meta name="twitter:description" content="Professional AI-powered SaaS landing page template with modern design.">
-    <meta name="twitter:image" content="assets/images/previews/ai-core-og-1200x630.png">
+    <meta name="twitter:image" content="assets/images/previews/ai-core-og-1200x630.webp">
     <meta name="twitter:image:alt" content="AI-CORE SaaS template preview">
     
     <!-- Favicon -->
-    <link rel="icon" type="image/x-icon" href="assets/images/favicon.ico">
+    <!-- Preload important social/hero preview image to help LCP when used as preview -->
+    <link rel="preload" as="image" href="assets/images/previews/ai-core-og-1200x630.webp">
+
+    <link rel="icon" type="image/png" href="assets/images/favicon-32.png">
     <link rel="apple-touch-icon" sizes="180x180" href="assets/images/apple-touch-icon.png">
 
     <!-- Preload Google Fonts -->
@@ -175,22 +178,22 @@
                 <p class="integrations-subtitle">Connect AI-CORE with your favorite tools</p>
                 <div class="integrations-logos">
                     <div class="integration-logo" tabindex="0" title="Zapier">
-                        <img src="assets/images/zapier-logo.svg" alt="Zapier logo">
+                        <img src="assets/images/zapier-logo.svg" alt="Zapier logo" width="48" height="48" loading="lazy" decoding="async">
                     </div>
                     <div class="integration-logo" tabindex="0" title="Slack">
-                        <img src="assets/images/slack-logo.svg" alt="Slack logo">
+                        <img src="assets/images/slack-logo.svg" alt="Slack logo" width="48" height="48" loading="lazy" decoding="async">
                     </div>
                     <div class="integration-logo" tabindex="0" title="Google Sheets">
-                        <img src="assets/images/google-sheets-logo.svg" alt="Google Sheets logo">
+                        <img src="assets/images/google-sheets-logo.svg" alt="Google Sheets logo" width="48" height="48" loading="lazy" decoding="async">
                     </div>
                     <div class="integration-logo" tabindex="0" title="Salesforce">
-                        <img src="assets/images/salesforce-logo.svg" alt="Salesforce logo">
+                        <img src="assets/images/salesforce-logo.svg" alt="Salesforce logo" width="48" height="48" loading="lazy" decoding="async">
                     </div>
                     <div class="integration-logo" tabindex="0" title="HubSpot">
-                        <img src="assets/images/hubspot-logo.svg" alt="HubSpot logo">
+                        <img src="assets/images/hubspot-logo.svg" alt="HubSpot logo" width="48" height="48" loading="lazy" decoding="async">
                     </div>
                     <div class="integration-logo" tabindex="0" title="Microsoft Teams">
-                        <img src="assets/images/teams-logo.svg" alt="Microsoft Teams logo">
+                        <img src="assets/images/teams-logo.svg" alt="Microsoft Teams logo" width="48" height="48" loading="lazy" decoding="async">
                     </div>
                 </div>
             </div>
@@ -881,7 +884,7 @@
                         </button>
                         <div class="faq-answer" id="faq-answer-5" role="region">
                             <div class="answer-content">
-                                <p>To transfer your membership, please contact our support team at support@ai-core.com with both account details. Our team will securely process the transfer within 24 hours while maintaining all your data and settings.</p>
+                                <p>To transfer your membership, please contact our support team at <a href="mailto:support@example.com">support@example.com</a> with both account details. Our team will securely process the transfer within 24 hours while maintaining all your data and settings.</p>
                             </div>
                         </div>
                     </div>
@@ -999,8 +1002,10 @@
     </div>
 
     <!-- Particles.js Library (CDN) -->
-    <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js" defer></script>
     
     <!-- Script Principal - Contém Progressive Loading, Typing Effect e Pricing Switch (MINIFIED for production) -->
-    <script src="assets/main.min.js"></script>
+    <script src="assets/js/console-filter.js" defer></script>
+    <script src="assets/js/particles-stub.js" defer></script>
+    <script src="assets/main.min.js" defer></script>
 </body>
